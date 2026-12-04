@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getting to Know Me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header" id="top">
+  <p class="prompt">~/portfolio $ <span id="typed"></span><span class="cursor"></span></p>
+  <h1>Rob Vincy Bernabe</h1>
+  <p class="sub">Getting to Know Me: My Personal Website</p>
+</div>
+
+<!-- NAVIGATION -->
+<div class="topnav">
+  <a href="#who">Who Am I?</a>
+  <a href="#family">Family</a>
+  <a href="#friends">Friends</a>
+  <a href="#circle">Other Circle</a>
+  <a href="#hobbies">Hobbies</a>
+  <a href="#dreams">Dreams</a>
+  <a href="#games">Games</a>
+  <a href="#lessons">Lessons</a>
+  <button id="themeBtn" class="nav-btn" type="button" aria-label="Toggle dark mode">Light mode</button>
+</div>
+
+<div class="row">
+  <!-- LEFT COLUMN: MAIN SECTIONS -->
+  <div class="leftcolumn">
+
+    <div class="card" id="who">
+      <div class="bar"><i></i><i></i><i></i><b>who-am-i.js</b></div>
+      <h2>Who Am I?</h2>
+      <h5>Name, age, and background</h5>
+      <div class="photo"><img src="me.jpg" alt="My photo" onerror="this.remove()"></div>
+      <p>Hi! My name is Rob Vincy Bernabe, and I am 16 years old from the Philippines. I am a Grade 11 ICT student who enjoys learning about technology, programming, and computers. I consider myself curious, creative, and eager to learn new things. I enjoy exploring new skills, solving problems, and improving myself both personally and academically.</p>
+    </div>
+
+    <div class="card" id="family">
+      <div class="bar"><i></i><i></i><i></i><b>family.json</b></div>
+      <h2>My Family</h2>
+      <h5>The people who raised me</h5>
+      <div class="photo"><img src="fam.jpg" alt="My family" onerror="this.remove()"></div>
+      <p>My family is important to me because they are my source of love, support, and motivation. They guide me through life's challenges, encourage me to pursue my dreams, and remind me that I am never alone. They inspire me to become a better person, and I am grateful for everything they do for me. No matter what happens, my family will always be one of the most important parts of my life.</p>
+    </div>
+
+    <div class="card" id="friends">
+      <div class="bar"><i></i><i></i><i></i><b>friends.js</b></div>
+      <h2>My Friends</h2>
+      <h5>Memorable moments together</h5>
+      <!-- IMAGE SLIDER: add or remove .slide blocks. Put your photo in images/ and edit the caption. -->
+      <div class="slider" id="slider">
+        <div class="slide active"><div class="photo"><img src="2d3bbb57-48e5-4ec2-98b3-2e9c35560672.jpg" alt="Friend 1" onerror="this.remove()"></div><p class="caption">Xander: One unforgettable moment with my friends happened when we were going downhill near Marcos Mansion. My friend Xander suddenly lost his brakes and crashed. It was a scary and unexpected moment, but after making sure he was okay, he just started laughing about what happened. We couldn't help but laugh with him. It became one of those unforgettable and hilarious memories that we still remember and talk about.</p></div>
+        <div class="slide"><div class="photo"><img src="738677992_2166991210823443_6769936537137487170_n.jpg" alt="Friend 2" onerror="this.remove()"></div><p class="caption">Yuri: One memorable moment I had with my friend Yuri was when I spotted him outside during heavy rain. Since we were both heading home, we decided to walk together despite the rain. By the time we got home, our school uniforms were completely soaked. It was a simple but memorable experience that turned an ordinary day into a fun memory with a friend.</p></div>
+        <div class="slide"><div class="photo"><img src="9228f759-3082-45c0-a615-96e8fb2ae5a1.webp" alt="Friend 3" onerror="this.remove()"></div><p class="caption">Sheenia: One of my fondest childhood memories was back in 3rd grade when Sheen approached me and asked about my Pokemon cards. They were actually knockoff Pokemon cards, but she still showed genuine interest in them. We ended up having a nice conversation for a while, and it was a simple yet wholesome interaction. Even though it happened years ago, I still remember it because a small conversation turned into a memorable childhood moment.</p></div>
+        <button class="arrow prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="arrow next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="dots" id="dots"></div>
+      </div>
+      <p>My friends who helped me at my lowest</p>
+    </div>
+
+    <div class="card" id="circle">
+      <div class="bar"><i></i><i></i><i></i><b>circle.json</b></div>
+      <h2>My Other Circle / Relatives</h2>
+      <h5>Relatives, classmates, and people who inspire me</h5>
+      <div class="grid">
+        <div class="person"><div class="photo"><img src="548b7058-9d96-4a5c-b010-212cc20ea2e0.jpg" alt="The Gymbros" onerror="this.remove()"></div><h3>The Gymbros</h3><p>My gym bros are more than just people I work out with they're friends who share the same goal of improving ourselves. We motivate each other, share advice, and push through challenging workouts together. Whether we're lifting weights or just having fun at the gym, they make every session more enjoyable. I'm grateful to have people who share the same passion for fitness and self-improvement.</p></div>
+        <div class="person"><div class="photo"><img src="7ac1f0ab-4fde-4ab6-8bf9-c80ba17f41ae.jpg" alt="Person 2" onerror="this.remove()"></div><h3>The Basketball Bros</h3><p>My basketball bros are the people I share countless games, laughs, and unforgettable moments with. Whether we're playing casually, competing against other teams, or just shooting hoops, they make every game more enjoyable. We motivate each other, learn from our mistakes, and create memories both on and off the court. I'm grateful to have friends who share the same love and passion for basketball.</p></div>
+        <div class="person"><div class="photo"><img src="c3012276-2fa7-486d-9786-d2328c1a2c1a.jpg" alt="Person 3" onerror="this.remove()"></div><h3>11 - Proficiency </h3><p>11-Proficiency is a class full of unforgettable memories, laughter, and chaos. We're known for always getting into trouble, making random jokes, and turning even the simplest moments into something memorable. Despite all the mischief and occasional trouble we get into, we're a group that makes school life more fun and exciting. I'll always cherish the memories and experiences I've shared with this class.</p></div>
+      </div>
+    </div>
+
+    <div class="card" id="hobbies">
+      <div class="bar"><i></i><i></i><i></i><b>hobbies.py</b></div>
+      <h2>Hobbies / Other Activities</h2>
+      <h5>What I love to do</h5>
+      <div class="grid">
+        <div class="person"><div class="photo"><img src="c19118eb-b231-4778-a85a-6f2354cd2743.jpg" alt="Hobby 1" onerror="this.remove()"></div><h3>Playing Guitar</h3><p>Playing guitar is one of the hobbies I enjoy, even though I wouldn't consider myself very good at it yet. I enjoy learning new chords, practicing songs, and improving my skills whenever I have free time. It's a fun way for me to express myself, relax, and appreciate music. I may still have a lot to learn, but I enjoy every moment of playing.</p></div>
+        <div class="person"><div class="photo"><img src="d5455414-a63a-416b-b975-125229741126.jpg" alt="Hobby 2" onerror="this.remove()"></div><h3>Working Out</h3><p>Working out has become an important part of my daily life. I started going to the gym because I wanted to improve myself, build strength, and become healthier. Although progress takes time and consistency, I enjoy challenging myself, learning new exercises, and seeing how far I've come. For me, working out is not just about physical improvement but also about discipline, confidence, and personal growth.</p></div>
+        <div class="person"><div class="photo"><img src="cd60fa8e-0e6f-4f4e-9cbf-d15142731027.jpg" alt="Hobby 3" onerror="this.remove()"></div><h3>Programming</h3><p>Programming is a hobby I'm passionate about. I enjoy the challenge of solving problems and creating something from scratch. It allows me to express my creativity and think logically. I'm constantly learning new technologies and improving my skills.</p></div>
+      </div>
+    </div>
+
+    <div class="card" id="dreams">
+      <div class="bar"><i></i><i></i><i></i><b>dreams.md</b></div>
+      <h2>My Dreams / Ambitions</h2>
+      <h5>Where I want to go</h5>
+      <div class="photo"><img src="dream.jpg" alt="My dream" onerror="this.remove()"></div>
+      <p>One of my biggest dreams is to become a cybersecurity professional. I'm fascinated by technology, computer systems, and the different ways they can be protected from cyber threats. I want to develop my skills in programming, networking, and ethical hacking so I can help keep people and organizations safe online. I know it will take a lot of hard work, patience, and dedication, but I'm determined to pursue this dream and build a successful future in the field of cybersecurity.</p>
+    </div>
+
+    <div class="card" id="games">
+      <div class="bar"><i></i><i></i><i></i><b>games.exe</b></div>
+      <h2>My Favorite Games</h2>
+      <h5>At least one educational or entertainment game</h5>
+      <div class="grid">
+        <div class="person"><div class="photo"><img src="game.jpg" alt="Game 1" onerror="this.remove()"></div><h3>Dark Souls Franchise</h3><p>Dark Souls is my favorite game because of its challenging gameplay, immersive world, and incredible atmosphere. I love how the game doesn't make things easy for you and rewards patience, persistence, and learning from mistakes. Its mysterious lore, unforgettable characters, and beautiful yet unforgiving environments make every playthrough feel special. For me, Dark Souls is more than just a game; it's a reminder that perseverance and determination can help you overcome even the toughest challenges.</p></div>
+        <div class="person"><div class="photo"><img src="rblx.png" alt="Game 2" onerror="this.remove()"></div><h3>Roblox</h3><p>Roblox is my second favorite game because of its endless variety of experiences. I enjoy exploring different games, trying out unique challenges, and playing with my friends. What makes it interesting is that there is always something new to discover, from adventure and roleplaying games to competitive experiences. It also allows players to express their creativity by creating their own games and worlds.</p></div>
+      </div>
+    </div>
+
+    <div class="card" id="lessons">
+      <div class="bar"><i></i><i></i><i></i><b>term2-lessons.html</b></div>
+      <h2>Lessons Learned from Term 2</h2>
+      <h5>HTML, CSS, and JavaScript</h5>
+      <p>Write what you learned in HTML, CSS, and JavaScript, and what was hard or fun.</p>
+      <!-- Click a lesson to open it -->
+      <details class="lesson" open><summary>HTML</summary><p>I learned that HTML is used to create the structure and content of a webpage. It uses elements and tags to add headings, paragraphs, images, links, buttons, and other content. I also learned how to organize information using different HTML elements.</p></details>
+      <details class="lesson"><summary>CSS</summary><p>I learned that CSS is responsible for the appearance and design of a website. It allows me to change colors, fonts, backgrounds, spacing, borders, and layouts. I also learned how to make webpages more organized and visually appealing.</p></details>
+      <details class="lesson"><summary>JavaScript</summary><p>I learned that JavaScript is a programming language used to add interactivity and dynamic behavior to websites. I learned how to manipulate the DOM, handle events, and create functions to make my webpages more engaging.</p></details>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN: SIDEBAR -->
+  <div class="rightcolumn">
+    <div class="card side">
+      <div class="bar"><i></i><i></i><i></i><b>profile.json</b></div>
+      <h2>About Me</h2>
+      <div class="photo"><img src="sleep.jpg" alt="Me" onerror="this.remove()"></div>
+      <p>3 Random facts about me: </p>
+      <button id="factBtn" class="btn" type="button">Show a fun fact</button>
+    </div>
+
+    <div class="card side">
+      <div class="bar"><i></i><i></i><i></i><b>facts.json</b></div>
+      <h3>Quick Facts</h3>
+      <ul class="facts">
+        <li>Favorite food: Rotiserrie Chicken</li>
+        <li>Favorite color: Blue</li>
+        <li>Favorite subject: Uwian</li>
+        <li>Dream job: Cybersecurity Professional </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <h2>console.log("Thanks for visiting!");</h2>
+  <!-- TODO: replace each # with the link to your own profile -->
+  <div class="contacts">
+    <a href="https://www.instagram.com/resture_resture?jplx=MTlndDMxa2tzdTk2NQ==" target="_blank" rel="noopener" class="ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+    <a href="https://www.facebook.com/Restureee/" target="_blank" rel="noopener" class="fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>Facebook</span></a>
+    <a href="https://github.com/Rad-eon" target="_blank" rel="noopener" class="gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>GitHub</span></a>
+  </div>
+  <p>Rob Vincy Bernabe &copy; 2026 &middot; <a href="#top">Back to top</a></p>
+</div>
+
+<!-- FUN FACT POP-UP -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">Fun fact about me</h3>
+    <p id="factText"></p>
+    <button id="closeBtn" class="btn" type="button">Close</button>
+  </div>
+</div>
+
+<script>
+// ---------- 1. Light / dark mode (site starts in dark mode) ----------
+const body = document.body;
+const themeBtn = document.getElementById("themeBtn");
+
+try {
+  if (localStorage.getItem("theme") === "light") body.classList.add("light");
+} catch (e) {}
+themeBtn.textContent = body.classList.contains("light") ? "Dark mode" : "Light mode";
+
+themeBtn.addEventListener("click", function () {
+  body.classList.toggle("light");
+  const isLight = body.classList.contains("light");
+  themeBtn.textContent = isLight ? "Dark mode" : "Light mode";
+  try { localStorage.setItem("theme", isLight ? "light" : "dark"); } catch (e) {}
+});
+
+// ---------- 2. Typing effect in the header ----------
+const typed = document.getElementById("typed");
+const command = "node about-me.js";
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  typed.textContent = command;
+} else {
+  let i = 0;
+  const timer = setInterval(function () {
+    typed.textContent = command.slice(0, ++i);
+    if (i >= command.length) clearInterval(timer);
+  }, 90);
+}
+
+// ---------- 3. Image slider (Friends section) ----------
+const slides = document.querySelectorAll("#slider .slide");
+const dotsBox = document.getElementById("dots");
+let current = 0;
+
+slides.forEach(function (_, i) {
+  const dot = document.createElement("button");
+  dot.className = "dot";
+  dot.setAttribute("aria-label", "Go to photo " + (i + 1));
+  dot.addEventListener("click", function () { showSlide(i); });
+  dotsBox.appendChild(dot);
+});
+
+function showSlide(n) {
+  current = (n + slides.length) % slides.length;
+  slides.forEach(function (s, i) { s.classList.toggle("active", i === current); });
+  dotsBox.querySelectorAll(".dot").forEach(function (d, i) { d.classList.toggle("on", i === current); });
+}
+document.querySelector("#slider .prev").addEventListener("click", function () { showSlide(current - 1); });
+document.querySelector("#slider .next").addEventListener("click", function () { showSlide(current + 1); });
+showSlide(0);
+
+// ---------- 4. Fun fact pop-up ----------
+// Edit this list with your own fun facts!
+const facts = [
+  "I tend to be more productive and creative at night, especially when I'm coding, gaming, or working on personal projects",
+  "I enjoy learning random facts and exploring topics that catch my attention, even if they're completely unrelated to what I'm studying.",
+  "Whether it's gaming, basketball, or other activities, I enjoy challenges and always try to improve my skills."
+];
+const modal = document.getElementById("modal");
+document.getElementById("factBtn").addEventListener("click", function () {
+  document.getElementById("factText").textContent = facts[Math.floor(Math.random() * facts.length)];
+  modal.hidden = false;
+});
+document.getElementById("closeBtn").addEventListener("click", function () { modal.hidden = true; });
+modal.addEventListener("click", function (e) { if (e.target === modal) modal.hidden = true; });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") modal.hidden = true; });
+
+// ---------- 5. Highlight the nav link of the section you are viewing ----------
+const links = document.querySelectorAll(".topnav a");
+const sections = document.querySelectorAll(".leftcolumn .card");
+window.addEventListener("scroll", function () {
+  let id = "";
+  sections.forEach(function (sec) {
+    if (window.scrollY >= sec.offsetTop - 120) id = sec.id;
+  });
+  links.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
+});
+</script>
+</body>
+</html>
